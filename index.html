@@ -317,7 +317,7 @@ footer.notes {
 <div class="wrap">
 
   <div class="snapshot-row">
-    <span>Snapshot · <span id="snapshot-range">4 Dec 2026</span></span>
+    <span>Snapshot · <span id="snapshot-range">5 Dec 2026</span></span>
   </div>
 
   <header class="hero">
@@ -499,6 +499,16 @@ footer.notes {
       <p class="topic-note">AI accelerating AI R&D itself — if this is optimised, it could theoretically lead to an "intelligence explosion" and lead to Artificial Superintelligence.</p>
       <div class="grid">
         <p class="empty-note" data-empty-placeholder>Nothing here this window.</p>
+        <article class="card" data-window="7" data-date="2026-12-04" id="gpt-6-2-astra-self-improvement">
+          <span class="mark mark-study" title="Research"></span>
+          <h4>Introducing GPT-6.2 Astra and Sol</h4>
+          <p>OpenAI said GPT-6.2 Astra is the first model it has deployed externally rated "High" for AI Self-Improvement under its Preparedness Framework, while sibling GPT-6.2 Sol stayed below that threshold, even though Astra missed the official cutoffs on two of the system card's three named evaluations — saving 42.87% of training time on NanoGPT against an 80% cutoff and closing 74.79% of the performance gap on PostTrainBench Lite against a 90% cutoff — while clearing MLE-Bench Revised's cutoff. Vals AI's independent RSI Index separately scored Astra at 29.01%, where 50% represents human-level performance, and concluded its self-improvement progress remains incremental and human-directed. The Batch reported OpenAI is shipping Astra despite the "High" rating by relying on monitoring of customers' use and tighter controls on its own research systems.</p>
+          <p class="related-note">↔ Related: <span class="rel rel-first">the same GPT-6.2 Astra system card's <a href="#gpt-6-2-jailbreak-regression">jailbreak-resistance regression against UK AISI's testing</a>, disclosed the same day</span></p>
+          <div class="tags">
+              <a class="tag" href="https://openai.com/index/introducing-gpt-6-2-astra-sol" target="_blank" rel="noopener">OpenAI · 17 Nov</a>
+              <a class="tag via" href="https://www.deeplearning.ai/the-batch/astra-returns-after-safety-concerns/" target="_blank" rel="noopener">via The Batch 382 · 4 Dec</a>
+            </div>
+        </article>
         <article class="card" data-window="30" data-date="2026-11-24">
           <span class="mark mark-study" title="Research"></span>
           <h4>Interpreting a recent acceleration in pretraining loss</h4>
@@ -513,15 +523,6 @@ footer.notes {
           <p>METR's combined Time Horizon 1.1 and TH2 evaluation suites found AI models' 50%-success time horizons on AI R&amp;D-relevant tasks have been doubling roughly every 3.6 months (95% CI: 2.1–4.9 months), with GPT-6 Astra and Claude Opus 5.5 both reaching roughly 40 and 39 hours respectively, though METR said only about 9% of the human baseline times behind that figure come from real timed human runs rather than estimates. On TH2's narrower, harder-to-game "verifiable" task subset, current public frontier models reached time horizons of up to 27 hours with an even faster apparent doubling time of about 1.65 months, which METR cautioned could be an artifact of task composition rather than real acceleration.</p>
           <div class="tags">
               <a class="tag" href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/" target="_blank" rel="noopener">METR · 20 Nov</a>
-            </div>
-        </article>
-        <article class="card" data-window="30" data-date="2026-11-17" id="gpt-6-2-astra-self-improvement">
-          <span class="mark mark-study" title="Research"></span>
-          <h4>Introducing GPT-6.2 Astra and Sol</h4>
-          <p>OpenAI said GPT-6.2 Astra is the first model it has deployed externally rated "High" for AI Self-Improvement under its Preparedness Framework, while sibling GPT-6.2 Sol stayed below that threshold, even though Astra missed the official cutoffs on two of the system card's three named evaluations — saving 42.87% of training time on NanoGPT against an 80% cutoff and closing 74.79% of the performance gap on PostTrainBench Lite against a 90% cutoff — while clearing MLE-Bench Revised's cutoff. Vals AI's independent RSI Index separately scored Astra at 29.01%, where 50% represents human-level performance, and concluded its self-improvement progress remains incremental and human-directed.</p>
-          <p class="related-note">↔ Related: <span class="rel rel-first">the same GPT-6.2 Astra system card's <a href="#gpt-6-2-jailbreak-regression">jailbreak-resistance regression against UK AISI's testing</a>, disclosed the same day</span></p>
-          <div class="tags">
-              <a class="tag" href="https://openai.com/index/introducing-gpt-6-2-astra-sol" target="_blank" rel="noopener">OpenAI · 17 Nov</a>
             </div>
         </article>
       </div>
@@ -719,6 +720,22 @@ footer.notes {
       <p class="topic-note">Pre- and post-deployment protections — safety guardrails, safety post-training, watermarking.</p>
       <div class="grid">
         <p class="empty-note" data-empty-placeholder>Nothing here this window.</p>
+        <article class="card" data-window="7" data-date="2026-12-05">
+          <span class="mark mark-event" title="Implementation"></span>
+          <h4>Joint statement from Anthropic and OpenAI on recent advances in cryptography</h4>
+          <p>Anthropic and OpenAI said researchers at each company separately found weaknesses in the underlying mathematics of some widely-used cryptography while testing unreleased internal models — weaknesses that don't affect NIST's post-quantum standards and pose no immediate public threat — then reported the findings to the US government and are coordinating with it on what to disclose and when. Both companies are moving their planned migration to post-quantum cryptography up from several years out to the first half of 2027 (sooner for critical systems), restricting access to the findings, and now test models for cryptographic capabilities before release while tightening safeguards against models helping develop new attacks on cryptography.</p>
+          <div class="tags">
+              <a class="tag" href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic · 5 Dec</a>
+            </div>
+        </article>
+        <article class="card" data-window="7" data-date="2026-12-02">
+          <span class="mark mark-event" title="Implementation"></span>
+          <h4>Joint statement on transition to post-quantum cryptography</h4>
+          <p>Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle jointly said they strongly support US government guidance to adopt NIST's Post-Quantum Cryptography standards and urged organizations to accelerate migration as soon as possible. The nine companies also pledged to help other organizations and governments implement the shift.</p>
+          <div class="tags">
+              <a class="tag" href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">Anthropic · 2 Dec</a>
+            </div>
+        </article>
         <article class="card" data-window="30" data-date="2026-11-16">
           <span class="mark mark-event" title="Implementation"></span>
           <h4>Strengthening online child safety</h4>
@@ -812,7 +829,7 @@ footer.notes {
     </div>
     <div class="notes-row">
       <span class="notes-label">Refresh</span>
-      <p class="notes-text">Refresh happens at midnight AEST daily — last updated 5 Dec 2026, 12:00am AEST.</p>
+      <p class="notes-text">Refresh happens at midnight AEST daily — last updated 6 Dec 2026, 12:00am AEST.</p>
     </div>
     <div class="notes-row">
       <span class="notes-label">LLM</span>
@@ -827,7 +844,7 @@ footer.notes {
 </div>
 
 <script>
-  var RANGES = { 7: '29 Nov–5 Dec 2026', 30: '6 Nov–5 Dec 2026' };
+  var RANGES = { 7: '30 Nov–6 Dec 2026', 30: '7 Nov–6 Dec 2026' };
   var MONTH_NAMES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var currentDays = 7;
   var currentSourceKey = null;
